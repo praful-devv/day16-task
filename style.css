@@ -1,0 +1,71 @@
+@font-face {
+    font-family: danger;
+    src: url(./Melted\ Monster.ttf);
+}
+
+*{
+              
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+                
+    height:100%;
+    width:100%;
+}
+
+#main{
+    height: 120%;
+    width:100%;
+    background: linear-gradient(rgba(40, 40, 40, 0.852));
+    padding:50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card{
+    height: 250px;
+    width:300px;
+    background-color: red;
+    overflow: hidden;
+    position: relative;
+    border-radius: 20px;
+}
+
+.card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#bar{
+    height:30%;
+    width: 100%;
+    /* background-color: #000; */
+    position: absolute;
+    bottom: -30%;
+    transition: all ease 0.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.card:hover #bar{
+    background: linear-gradient(transparent,black);
+    bottom: 0;
+   
+}
+
+#bar h1{
+    color:#fff;
+    font-family: danger;
+    font-size: 40px;
+    font-weight: 600;
+    text-transform: capitalize;
+    letter-spacing: 5px;
+}
